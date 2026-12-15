@@ -6,6 +6,8 @@
 
 📖 Read on the blog: [blog.zimin.dev/css-optimisation-how-to-make-styles-load-faster](https://blog.zimin.dev/css-optimisation-how-to-make-styles-load-faster/)
 
+▶️ Live demo: [zimindev.github.io/blog-css-optimisation](https://zimindev.github.io/blog-css-optimisation/)
+
 Hi, friends! By default CSS blocks rendering: until the styles are loaded, the visitor sees a blank page. So smaller and better organised CSS means a faster first screen. Here is what you can do.
 
 ## 1. Minify
