@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "css": "postcss src/style.css -o dist/style.min.css"
+  },
+  "browserslist": ["defaults"]
+}
